@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.featurevoting.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.featurevoting.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.featurevoting.app-debug-32:/layout_item_feature.xml.flat",
+        "source": "com.example.featurevoting.app-main-34:/layout/item_feature.xml"
+    }
+]

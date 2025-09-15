@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+id createButton
+id description
+id descriptionInput
+id form
+id recycler
+id title
+id titleInput
+id upvote
+id votes
+layout activity_main
+layout item_feature
+style Theme.Material3.DayNight.NoActionBar
